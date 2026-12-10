@@ -1,0 +1,22 @@
+{
+  "name": "profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5002 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --port 5002 --strictPort"
+  },
+  "dependencies": {
+    "@demo/ui": "0.1.0",
+    "@reduxjs/toolkit": "^2.16.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-redux": "^9.2.0"
+  },
+  "devDependencies": {
+    "@module-federation/vite": "^1.26.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  }
+}

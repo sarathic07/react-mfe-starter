@@ -1,0 +1,15 @@
+{
+  "name": "@demo/ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared components used by every app. Each component is its own subpath, so importing one never pulls in another.",
+  "type": "module",
+  "exports": {
+    "./Button": "./src/Button.jsx",
+    "./Card": "./src/Card.jsx",
+    "./styles.css": "./src/styles.css"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  }
+}

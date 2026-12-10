@@ -1,0 +1,9 @@
+/* One stylesheet for the whole platform. The host loads it once; remotes only use the class names. */
+:root { --brand: #2457d6; --ink: #1c2230; --line: #dfe3ea; font-family: system-ui, sans-serif; color: var(--ink); }
+body { margin: 0; background: #f6f7fa; }
+.ui-btn { border: 0; border-radius: 6px; padding: 8px 14px; font: inherit; cursor: pointer; }
+.ui-btn--primary { background: var(--brand); color: #fff; }
+.ui-btn--ghost { background: transparent; color: var(--brand); border: 1px solid var(--brand); }
+.ui-btn:focus-visible { outline: 3px solid #9bb5f5; outline-offset: 2px; }
+.ui-card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 20px; margin-bottom: 16px; }
+.ui-card__title { margin: 0 0 12px; font-size: 18px; }

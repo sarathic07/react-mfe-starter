@@ -1,0 +1,17 @@
+{
+  "name": "react-mfe-starter",
+  "private": true,
+  "description": "React micro-frontend starter: one host, two remotes and a shared UI library, wired with Module Federation on Vite.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w dashboard -w profile -w host",
+    "start": "concurrently -n host,dashboard,profile -c blue,green,magenta \"npm run preview -w host\" \"npm run preview -w dashboard\" \"npm run preview -w profile\"",
+    "demo": "npm run build && npm run start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
