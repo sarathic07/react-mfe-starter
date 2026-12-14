@@ -33,7 +33,7 @@ export default function DashboardApp() {
 
   return (
     <Card title={`Dashboard${userName ? ` for ${userName}` : ''}`}>
-      <p>{open} of {tasks.length} tasks open. This page is the <b>dashboard</b> remote, served from port 5001.</p>
+      <p>{open} of {tasks.length} tasks open. This page is the <b>dashboard</b> remote, served from <code>{new URL(import.meta.url).host}</code>.</p>
       <ul>
         {tasks.map((t) => (
           <li key={t.id} style={{ marginBottom: 8 }}>

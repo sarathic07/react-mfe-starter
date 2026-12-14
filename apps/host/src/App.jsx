@@ -10,7 +10,7 @@ export default function App({ tenantId }) {
     <div style={{ display: 'grid', gridTemplateColumns: '220px 1fr', minHeight: '100vh' }}>
       <nav aria-label="Main" style={{ background: '#1c2230', color: '#fff', padding: 20 }}>
         <p style={{ margin: '0 0 4px', fontWeight: 700 }}>{tenant.label}</p>
-        <p style={{ margin: '0 0 20px', fontSize: 13, opacity: 0.7 }}>host · port 5000</p>
+        <p style={{ margin: '0 0 20px', fontSize: 13, opacity: 0.7 }}>host · {window.location.host}</p>
         {tenant.modules.map((id) => (
           <NavLink
             key={id}

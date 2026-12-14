@@ -25,7 +25,7 @@ export default function ProfileApp() {
 
   return (
     <Card title="My profile">
-      <p>This page is the <b>profile</b> remote, served from port 5002. Save a name, then open the dashboard: it reads the same store.</p>
+      <p>This page is the <b>profile</b> remote, served from <code>{new URL(import.meta.url).host}</code>. Save a name, then open the dashboard: it reads the same store.</p>
       <form
         onSubmit={(e) => {
           e.preventDefault();

@@ -2,7 +2,7 @@
 import react from '@vitejs/plugin-react';
 import { federation } from '@module-federation/vite';
 
-const origin = 'http://localhost:5001';
+const origin = process.env.REMOTE_ORIGIN ?? 'http://localhost:5001';
 
 export default defineConfig(({ command }) => ({
   // Absolute base in builds, so chunk URLs resolve to this remote even when the host loads them.

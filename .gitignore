@@ -3,3 +3,4 @@ dist/
 .__mf__temp/
 *.log
 .env
+.vercel
